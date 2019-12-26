@@ -1,5 +1,5 @@
 # Powerteam
-## En webbplats kommer till
+-En webbplats kommer till
 ## Viktiga komihåg
 
 * Syfte med kommunikationen
